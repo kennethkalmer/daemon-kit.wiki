@@ -1,0 +1,8 @@
+A collection of blog posts, articles and presentations on writing daemon processes with Ruby (with and without daemon-kit involved).
+
+* "Memory-hungry Ruby daemons":http://www.mikeperham.com/2009/05/25/memory-hungry-ruby-daemons/ - Blog post by Mike Perham on how to guide MRI's memory allocation.
+* "Angels & Daemons":www.thoughtbot.com/assets/angels_and_daemons.pdf - The original Thoughbot presentation that started it all.
+* "Q&A with the Scout Agent":http://blog.scoutapp.com/articles/2009/07/08/scout-agent-ruby-long-running-daemon - Clever tricks used by the Scout Agent to prevent memory leaks and remain speedy.
+* "Verifying good behavior for Ruby daemons":http://www.mindbucket.com/2009/02/24/ruby-daemons-verifying-good-behavior/ - Interesting post on making sure sleeping daemons stay sleeping.
+* "RubyKaigi 2009 Lightning Talk on daemon-kit":http://www.slideshare.net/kenneth.kalmer/daemon-kit-rubykaigi-2009
+* "5 Things You Don’t Know About User IDs That Will Destroy You":http://timetobleed.com/5-things-you-dont-know-about-user-ids-that-will-destroy-you/ - Very important read if you plan on dropping privileges in your daemon
