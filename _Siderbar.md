@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Safely]]
+* [[Arguments]]
 * [[EventMachine]]
 * [[Generators]]
