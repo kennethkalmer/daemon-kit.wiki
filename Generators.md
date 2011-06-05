@@ -5,4 +5,10 @@ quickly. We provide the following generators out the box:
 * [[AMQP]] client (evented)
 * Nanite agent
 * [[Cron-style|Cron]] daemon
-* [[ruote]] remote participants
+* [[ruote|Ruote]] remote participants
+
+You select the generator by providing the `-i` flag to the `daemon-kit`
+command, for example:
+
+  $ daemon-kit -i xmpp my\_daemon
+
