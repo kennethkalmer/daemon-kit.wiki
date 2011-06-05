@@ -1,5 +1,7 @@
 * [[Home]]
 * [[Safely]]
 * [[Arguments]]
+* [[Configuration]]
+* [[Booting|Boot]]
 * [[EventMachine]]
 * [[Generators]]
