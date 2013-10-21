@@ -16,7 +16,7 @@ and present the output of the loggers to STDOUT.
 stop
 ----
 
-Stops a running daemon. If the `--pidfile` argument is provie
+Stops a running daemon. If the `--pidfile` argument is provieded
 
 Builtin arguments
 =================
